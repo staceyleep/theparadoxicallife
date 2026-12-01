@@ -190,6 +190,13 @@ details p + p { margin-top: -8px; }
 
 .btn.soon { background: var(--sage); color: var(--forest); cursor: default; pointer-events: none; }
 
+.books { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 22px; list-style: none; margin-top: 40px; }
+.book { width: 210px; text-align: center; }
+.book img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 8px; box-shadow: 0 10px 24px rgba(47, 74, 58, 0.18); }
+.book h3 { font-size: 1.05rem; line-height: 1.3; margin: 16px 0 4px; }
+.book p { font-size: 0.9rem; color: var(--muted); }
+@media (max-width: 800px) { .books { gap: 24px 14px; } .book { width: calc(50% - 7px); } }
+
 /* Contact */
 .contact-box { background: var(--forest); color: #eef3ea; border-radius: 32px; padding: 60px 40px; text-align: center; }
 .contact-box h2 { color: #fff; }
