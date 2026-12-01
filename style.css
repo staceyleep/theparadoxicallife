@@ -108,9 +108,10 @@ section.tint { background: var(--mist); }
 .steps p { color: var(--muted); font-size: 0.97rem; }
 
 /* Inner pages */
-.page-head { padding: 70px 0 56px; background: linear-gradient(180deg, var(--mist), var(--cream)); text-align: center; }
+.page-head { padding: 70px 0 32px; background: linear-gradient(180deg, var(--mist), var(--cream)); text-align: center; }
 .page-head h1 { font-size: clamp(2rem, 4.4vw, 3rem); margin-bottom: 14px; }
 .page-head .lead { margin: 0 auto; }
+.page-head + section { padding-top: 24px; }
 .nav a.current { color: var(--forest); font-weight: 500; }
 .prose { max-width: 40em; margin-inline: auto; }
 .prose p { color: var(--muted); }
@@ -165,6 +166,8 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 
 @media (max-width: 800px) {
   body { font-size: 16px; }
+  .page-head { padding-bottom: 24px; }
+  .page-head + section { padding-top: 16px; }
   .hero h1 { font-size: clamp(1.5rem, 7.4vw, 3.1rem); }
   .brand { padding-bottom: 0.7rem; gap: 10px; }
   .brand .mark { width: 34px; margin-bottom: 0.7rem; }
