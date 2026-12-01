@@ -63,6 +63,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; color: var(--forest); 
 h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); margin-bottom: 22px; }
 h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); margin-bottom: 18px; }
 h3 { font-size: 1.3rem; margin-bottom: 10px; }
+.hero h1 { font-size: clamp(1.9rem, 4.2vw, 3.1rem); }
+.nowrap { white-space: nowrap; }
 .lead { font-size: 1.12rem; color: var(--muted); max-width: 34em; margin-bottom: 30px; }
 .actions { display: flex; gap: 14px; flex-wrap: wrap; }
 
@@ -159,6 +161,7 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 
 @media (max-width: 800px) {
   body { font-size: 16px; }
+  .hero h1 { font-size: clamp(1.5rem, 7.4vw, 3.1rem); }
   .brand { padding-bottom: 0.7rem; gap: 10px; }
   .brand .mark { width: 34px; margin-bottom: 0.7rem; }
   .brand .the { font-size: 0.62rem; letter-spacing: 0.5em; }
