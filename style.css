@@ -168,7 +168,7 @@ details p + p { margin-top: -8px; }
 .lengths > div { background: var(--mist); border-radius: 16px; padding: 20px 14px; }
 .lengths .big { margin: 0 0 8px; }
 @media (max-width: 500px) { .lengths { grid-template-columns: 1fr; } }
-.format { margin-top: 22px; font-weight: 500; color: var(--moss); }
+.card p.format { align-self: stretch; margin-top: 22px; padding: 14px 16px; border-radius: 12px; background: var(--forest); color: #fff; font-family: var(--serif); font-size: 1.25rem; letter-spacing: 0.01em; }
 
 /* Contact */
 .contact-box { background: var(--forest); color: #eef3ea; border-radius: 32px; padding: 60px 40px; text-align: center; }
