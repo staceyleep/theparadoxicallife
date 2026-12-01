@@ -118,7 +118,7 @@ section.tint { background: var(--mist); }
 .prose p + p { margin-top: 16px; }
 .prose h2 { margin-top: 8px; }
 .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-top: 40px; }
-.big { font-family: var(--serif); font-size: 2rem; color: var(--forest); line-height: 1.1; }
+.big, .card p.big { font-family: var(--serif); font-size: 2rem; color: var(--forest); line-height: 1.1; }
 .card .big + p { margin-top: 8px; }
 
 .creds { list-style: none; margin-top: 14px; }
@@ -161,6 +161,12 @@ details p + p { margin-top: -8px; }
 .marquee:hover .rolling, .marquee:active .rolling { animation-play-state: paused; }
 @keyframes roll { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .marquee { overflow-x: auto; } .orgs.rolling { animation: none; } .orgs.rolling .copy { display: none; } }
+
+.block { margin-top: 56px; }
+.block > h3 { font-size: 1.6rem; }
+.block > .lead { margin-bottom: 0; }
+.block .two, .block > h3 + .card { margin-top: 24px; }
+.format { margin-top: 22px; font-weight: 500; color: var(--moss); }
 
 /* Contact */
 .contact-box { background: var(--forest); color: #eef3ea; border-radius: 32px; padding: 60px 40px; text-align: center; }
