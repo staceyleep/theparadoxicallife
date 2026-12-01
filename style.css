@@ -188,6 +188,8 @@ details p + p { margin-top: -8px; }
 @media (max-width: 800px) { .rolling-quotes > li { flex-basis: 290px; } }
 @media (prefers-reduced-motion: reduce) { .rolling-quotes { animation: none; } .rolling-quotes > li[aria-hidden] { display: none; } }
 
+.btn.soon { background: var(--sage); color: var(--forest); cursor: default; pointer-events: none; }
+
 /* Contact */
 .contact-box { background: var(--forest); color: #eef3ea; border-radius: 32px; padding: 60px 40px; text-align: center; }
 .contact-box h2 { color: #fff; }
